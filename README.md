@@ -30,7 +30,7 @@
 
 | 项目 | 栈 / 方向 | 简介 |
 | :--- | :--- | :--- |
-| **[CFmcp](https://github.com/Syntheticlight/CFmcp)** | `Go` · `MCP` · `Cloudflare` | **~10 MB 单文件远程 MCP 服务**，原生联动 Cloudflare Tunnel & Zero Trust，支持 Linux / Windows / macOS / Docker，让 Gemini、ChatGPT、Claude 网页端直接安全云控真机 |
+| **[CFmcp](https://github.com/Syntheticlight/CFmcp)** | `Go` · `MCP` · `Cloudflare` | **~10 MB 单文件远程 MCP 服务**，原生联动 Cloudflare Tunnel & Zero Trust，支持 Linux / Windows / macOS / Docker，让 Gemini、ChatGPT、Claude 网页端直接安全云控真机（中 / 繁 / EN / 日 / 韩 / ES / FR / DE 多语言文档） |
 | **[GitPen](https://github.com/Syntheticlight/GitPen)** | `Vue` · `Cloudflare Pages` | **无服务器云端 Markdown 笔记（千笔）**，基于 Cloudflare Pages + Git 仓库存储，零服务器成本部署 |
 | **[Muse 完全实操手册](https://github.com/Syntheticlight/muse)** | `Web` · `AI Guide` | 零依赖单页中文指南，收录 146 个高频 AI 实用场景与可复制提示词 |
 
